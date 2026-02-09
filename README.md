@@ -2,7 +2,7 @@
 
 Check BAM (Block Assembly Marketplace) subsidy eligibility, claim status, and available rewards for any Solana validator.
 
-Built by [Lua Sol Foundation](https://luasol.org) 🌙
+Built by [Lua Sol Foundation](https://luasolfoundation.xyz) 🌙
 
 ## Features
 
@@ -59,6 +59,6 @@ MIT
 
 ## Links
 
-- [Lua Sol Foundation](https://luasol.org)
+- [Lua Sol Foundation](https://luasolfoundation.xyz)
 - [BAM Documentation](https://docs.jito.wtf/block-engine/block-assembly-marketplace/)
 - [Solana Validators](https://solana.com/validators)
